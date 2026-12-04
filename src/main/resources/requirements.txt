@@ -1,0 +1,10 @@
+
+1. Single root like linux.
+2. Operations need to support: ls, rm, create, mv
+3. Exceptions for invalid paths
+
+Entities:
+- File
+- Folder
+- Path
+- FileSystem
