@@ -1,8 +1,11 @@
 package org.example;
 
+import java.util.concurrent.locks.ReentrantLock;
+
 public abstract class FileSystemEntry {
     private String name;
     private Folder parent;
+    protected ReentrantLock lock;
 
     public FileSystemEntry(String name,Folder parent){
         this.name=name;

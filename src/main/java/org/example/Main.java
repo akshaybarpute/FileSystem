@@ -18,13 +18,23 @@ public class Main {
 
         FileSystem fs=new FileSystem();
         File textFile=new File("doc1.txt",null);
+        File newTextFile=new File("untitled.txt",null);
+
+        newTextFile.setContent("abcd 1234");
         textFile.setContent("Hello World");
+
         fs.addFile("/Documents/doc1.txt",textFile);
+        fs.addFile("/Documents/new_folder/untitled.txt",newTextFile);
         FileSystemEntry retrieved=fs.getFile("/Documents/doc1.txt");
+        FileSystemEntry retrieved2=fs.getFile("/Documents/new_folder/untitled.txt");
         System.out.println(retrieved);
         if(retrieved instanceof File){
             System.out.println("inside the retrieved check");
             System.out.println(((File) retrieved).getContent());
+        }
+        if(retrieved instanceof File){
+            System.out.println("inside the retrieved check");
+            System.out.println(((File) retrieved2).getContent());
         }
 
     }
